@@ -31,7 +31,6 @@ An interactive embedded electronics project built on an **Elegoo Uno R3** that m
 | Stimulus Type | Average Reaction Time (ms) | Best Time (ms) | Setup |
 | :--- | :---: | :---: | :--- |
 | **Visual + Audio** (LED + Buzzer) | `XXX ms` | `XXX ms` | Pin 8 LED + Pin 9 Buzzer active |
-| **Visual Only** (LED Only) | `XXX ms` | `XXX ms` | Buzzer disconnected from Pin 9 |
 
 **Takeaway:** *(Write 1–2 sentences summarizing your actual data—for example, how many milliseconds faster your average response was with the buzzer connected vs. LED only.)*
 
