@@ -30,7 +30,7 @@ An interactive embedded electronics project built on an **Elegoo Uno R3** that m
 ## Stimulus Comparison Results (10 Trials per Condition)
 | Stimulus Type | Average Reaction Time (ms) | Best Time (ms) | Setup |
 | :--- | :---: | :---: | :--- |
-| **Visual + Audio** (LED + Buzzer) | `XXX ms` | `XXX ms` | Pin 8 LED + Pin 9 Buzzer active |
+| **Visual + Audio** (LED + Buzzer) | `268 ms` | `210 ms` | Pin 8 LED + Pin 9 Buzzer active |
 
 **Takeaway:** *(Write 1–2 sentences summarizing your actual data—for example, how many milliseconds faster your average response was with the buzzer connected vs. LED only.)*
 
