@@ -3,9 +3,12 @@
 An interactive embedded electronics project built on an **Elegoo Uno R3** that measures human reaction time to the millisecond, catches premature button presses ("false starts"), and compares response speeds between **visual-only** and **combined visual + auditory** cues.
 
 ## Hardware & Demo
-![Top-Down Breadboard Wiring](media/wiring-top-down.jpg)
+![Wiring Top View](media/Wiring-top-view.png)
+![Breadboard Side View](media/Breadboard-wiring-side-view.png)
+![Arduino Board Top View](media/Arduinoboard-wiring-top-view.png)
+![Components Top View](media/Components-top-view.png)
 
-* **Demo Video:** [Watch Demo Clip](media/demo-video.mp4) *(or replace with your unlisted YouTube link)*
+* **Demo Video:** [Watch Demo Clip](https://youtube.com/shorts/EbEW1R3jh50?feature=share) *(or replace with your unlisted YouTube link)*
 * **Serial Monitor Output:** ![Serial Monitor Results](media/serial-monitor-results.png)
 
 ## Components
