@@ -27,12 +27,12 @@ An interactive embedded electronics project built on an **Elegoo Uno R3** that m
 * **Internal Pull-Up Resistor (`INPUT_PULLUP`):** Uses the ATmega328P's built-in pull-up resistor on Pin 2, preventing floating-pin noise and removing the need for an external button resistor.
 * **Hardware Debugging:** During initial breadboard testing, aligning the 4-pin button across the center gap and wiring across diagonally opposite legs eliminated a continuous shorted state on Pin 2.
 
-## Stimulus Comparison Results (10 Trials per Condition)
-| Stimulus Type | Average Reaction Time (ms) | Best Time (ms) | Setup |
+## Stimulus Results (10 Trials — Visual + Audio)
+| Condition | Average Reaction Time (ms) | Best Time (ms) | Setup |
 | :--- | :---: | :---: | :--- |
-| **Visual + Audio** (LED + Buzzer) | `268 ms` | `210 ms` | Pin 8 LED + Pin 9 Buzzer active |
+| **Visual + Audio** (LED + Buzzer) | `268 ms` | `210 ms` | Pin 8 LED + Pin 9 Buzzer active simultaneously |
 
-**Takeaway:** *(Write 1–2 sentences summarizing your actual data—for example, how many milliseconds faster your average response was with the buzzer connected vs. LED only.)*
+**Takeaway:** Across 10 trials reacting to simultaneous LED and buzzer cues, my average reaction time was **268 ms** with a best time of **210 ms**. Non-blocking polling with `millis()` captured millisecond-level response times while watching for early button presses during each randomized countdown.
 
 ## How to Run
 1. Wire the breadboard using the pin connections table above and connect the Uno R3 via USB.
