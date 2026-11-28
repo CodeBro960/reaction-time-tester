@@ -8,7 +8,7 @@ An interactive embedded electronics project built on an **Elegoo Uno R3** that m
 ![Arduino Board Top View](media/Arduinoboard-wiring-top-view.png)
 ![Components Top View](media/Components-top-view.png)
 
-* **Demo Video:** [Watch Demo Clip](https://youtube.com/shorts/EbEW1R3jh50?feature=share) *(or replace with your unlisted YouTube link)*
+* **Demo Video:** [Watch Demo Clip](https://youtube.com/shorts/EbEW1R3jh50?feature=share)
 * **Serial Monitor Output:** ![Serial Monitor Results](media/serial-monitor-results.png)
 
 ## Components
