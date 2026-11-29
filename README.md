@@ -29,7 +29,7 @@ An interactive embedded electronics project built on an **Elegoo Uno R3** that m
 | :--- | :--- | :--- |
 | **Tactile Push-Button** | Digital Pin 2 & GND | Wired diagonally across the center divider; uses internal pull-up |
 | **Stimulus LED** | Digital Pin 8 & GND | `220Ω` resistor wired in series with the anode (`+`) |
-| **Buzzer (Optional)** | Digital Pin 9 & GND | Can be omitted when testing LED-only cues |
+| **Buzzer (Optional)** | Digital Pin 9 & GND | Can be ignored when testing LED-only cues |
 
 ## Technical & Firmware Highlights
 - **Non-Blocking Timing (`millis()`):** Uses `millis()` during the randomized `2000–5000 ms` countdown so premature presses immediately trigger a false-start alert instead of freezing during `delay()`.
